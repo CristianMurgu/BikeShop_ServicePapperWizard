@@ -1,0 +1,2 @@
+pip install pyinstaller
+pyinstaller --noconsole --onefile --name "BikeCenter" main.py
